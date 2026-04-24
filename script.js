@@ -4,7 +4,7 @@ async function sendData() {
     const dataArray = input.split(",").map(item => item.trim());
 
     try {
-        const res = await fetch("http://localhost:3000/bfhl", {
+        const res = await fetch("https://bfhl-api-project-3.onrender.com/bfhl", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
